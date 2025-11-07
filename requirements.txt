@@ -1,0 +1,23 @@
+# Core Data & Analysis
+pandas
+matplotlib
+seaborn
+google-genai
+google-generativeai
+python-multipart
+openpyxl
+# Azure OpenAI & Environment
+openai
+python-dotenv
+uvicorn
+# API Framework
+flask
+flask-restful
+flask-swagger-ui
+fastapi
+
+# PDF Processing
+PyPDF2
+PyYAML
+google-cloud-storage
+azure-storage-blob
